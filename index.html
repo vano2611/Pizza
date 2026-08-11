@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Italia</title>
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Header -->
+     <header>
+        <h1>Form Pemesanan Pizza</h1>
+        <p><B>Pizza lezat cepat sampai ke rumah anda🍕</B></p>
+        
+        <nav>
+            <a href="">Lihat Menu</a> |
+            <a href="">Pesan Sekarang</a> |
+            <a href="">Kontak Kami</a>
+        </nav>
+        <hr>
+    </header>
+    <!-- Section: Promo -->
+     <section>
+        <h3>Promo Hari Ini</h3>
+        <img src="promo pizza.jpg" alt="Promo Pizza" width="350">
+        <p><b><mark>Diskon 30%</mark> Untuk Semua Pizza Berukuran Besar!!</b></p>
+
+        <ul>
+            <li>Adonannya Empukk</li>
+            <li>Harganya Murah</li>
+            <li>Bumbunya Kerasa</li>
+        </ul>
+     </section>
+
+     <!-- Section Menu -->
+      <section>
+        <h3>Menu Kami</h3>
+        <table border="1">
+            <tr>
+                <th>Nama</th>
+                <th>Ukuran</th>
+                <th>Harga</th>
+            </tr>
+            <tr>
+                <td>Pizza Pepperoni</td>
+                <td>Large</td>
+                <td>80,000</td>
+            </tr>
+            <tr>
+                <td>Pizza Jamur</td>
+                <td>Medium</td>
+                <td>65,000</td>
+            </tr>
+            <tr>
+                <td>Pizza Tuna</td>
+                <td>Large</td>
+                <td>75,000</td>
+            </tr>
+            <tr>
+                <td>Pizza Truffle</td>
+                <td>Medium</td>
+                <td>85,000</td>
+            </tr>
+        </table>
+      </section>
+
+      <!-- Section Order Form -->
+       <section>
+        <h3>Pesan Disini:</h3>
+        <form action="https://formspree.io/f/xljrryjz" method="POST">
+             <label for="Pemesan">Nama Anda</label><br>
+             <input type="text" id="Pemesan" name="Pemesan"><br><br>
+
+             <label for="email">Email Anda:</label><br>
+             <input type="email" id="email" name="email"><br><br>
+
+             <label for="ukuran">Ukuran Pizza:</label>
+             <select id="Ukuran" name="Ukuran">
+                <option value="">Pilih Size Pizza</option>
+                <option value="Small">Small</option>
+                <option value="Medium">Medium</option>
+                <option value="Large">Large</option>
+             </select><br><br>
+
+             <label for="Topping">Pilih Topping:</label>
+             <br><input type="checkbox" id="Topping" name="Topping" value="Jamur"> Jamur
+             <br><input type="checkbox" id="Topping" name="Topping" value="Pepperoni"> Pepperoni
+             <br><input type="checkbox" id="Topping" name="Topping" value="Truffle"> Truffle
+             <br><input type="checkbox" id="Topping" name="Topping" value="Tuna"> Tuna <br><br>
+             
+             <label for="Saus">Pilih Jenis Saus:</label>
+             <br><input type="radio" id="saus" name="saus" value="BBQ">Saus BBQ
+             <br><input type="radio" id="saus" name="saus" value="Tomat">Saus Tomat
+             <br><input type="radio" id="saus" name="saus" value="Pesto">Saus Pesto <br><br>
+
+             <label for="">Catatan</label>
+             <br><textarea name="" id="" cols="45" rows="6"></textarea>
+
+             <br><br><button type="Submit">Kirim Pesanan</button>
+
+            </form>
+       </section>
+
+             <!-- Section Kontak -->
+              <section id="#Kontak">
+                <h1>Kontak Kami</h1>
+                <p>📍JL.jurang mangu barat, cikini townhouse, Kota Tangerang Selatan</p>
+                <p>📞<a target="_blank" href="https://wa.me/6285955238706?text=halo20%saya20%mau20%pesan%pizza.">62+ 859-5523-8706</a></p>
+                <p>✉️<a target="_blank" href="chivanorahman26@gmail.com">chivanorahman26@gmail.com</a></p>
+
+              </section>
+
+              <!-- Footer -->
+               <footer>
+                <hr>
+                <p>&copy; Vano 2026 Pizza Italia.all rights reserved</p>
+               </footer>
+</body>
+</html>
